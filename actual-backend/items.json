@@ -1,0 +1,100 @@
+{
+  "items": [
+    [
+      {
+        "id": "001",
+        "image": "images/1.jpg",
+        "company": "Software Development",
+        "item_name": "Build the future with code and innovation",
+        "original_price": 145,
+        "current_price": 60,
+        "discount_percentage": 42,
+        "return_period": 4,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 4.5, "count": 140 }
+      },
+      {
+        "id": "002",
+        "image": "images/2.jpg",
+        "company": "Data Analytics",
+        "item_name": "Examining raw data to uncover patterns",
+        "original_price": 259,
+        "current_price": 157,
+        "discount_percentage": 42,
+        "return_period": 14,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 4.3, "count": 24 }
+      },
+      {
+        "id": "003",
+        "image": "images/3.jpg",
+        "company": "Communication Skills",
+        "item_name": "Develop communication skills",
+        "original_price": 199,
+        "current_price": 95,
+        "discount_percentage": 15,
+        "return_period": 14,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 4.1, "count": 249 }
+      },
+      {
+        "id": "004",
+        "image": "images/4.jpg",
+        "company": "Machine Learning",
+        "item_name": "Branch of the Artificial Intelligence",
+        "original_price": 199,
+        "current_price": 59,
+        "discount_percentage": 0,
+        "return_period": 14,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 5, "count": 10 }
+      },
+      {
+        "id": "005",
+        "image": "images/5.jpg",
+        "company": "Artificial Intelligence",
+        "item_name": "Artificial Intelligence is The Branch Of Computer Science",
+        "original_price": 399,
+        "current_price": 89,
+        "discount_percentage": 65,
+        "return_period": 14,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 4.2, "count": 3500 }
+      },
+      {
+        "id": "006",
+        "image": "images/6.jpg",
+        "company": "Big Data",
+        "item_name": "Big Data Refers To Massive, Complex Datasets",
+        "original_price": 395,
+        "current_price": 145,
+        "discount_percentage": 0,
+        "return_period": 14,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 0, "count": 0 }
+      },
+      {
+        "id": "007",
+        "image": "images/7.jpg",
+        "company": "Data Base Management System",
+        "item_name": "In This We Know how to Manage Data Base",
+        "original_price": 199,
+        "current_price": 39,
+        "discount_percentage": 60,
+        "rating": { "stars": 4.2, "count": 388 }
+      },
+      {
+        "id": "008",
+        "image": "images/8.jpg",
+        "company": "Machine Learning Techniques",
+        "item_name": "How We Can Use and Handle Machine",
+        "original_price": 285,
+        "current_price": 142,
+        "discount_percentage": 50,
+        "return_period": 14,
+        "delivery_date": "4 APR 2026",
+        "rating": { "stars": 4.2, "count": 5200 }
+      }
+    ]
+  ]
+}
